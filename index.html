@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>zpiimasavollar — Mantiqiy savollar</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header>
+    <h1>zpiimasavollar</h1>
+    <p>Mantiqiy savollar to'plovi — bepul, tez va ochiq manba</p>
+  </header>
+
+  <main>
+    <section class="controls card">
+      <div class="row">
+        <input id="search" placeholder="Qidirish (sarlavha, teg)..." />
+        <select id="difficulty">
+          <option value="all">Qiyinlik: Barchasi</option>
+          <option value="easy">Oson</option>
+          <option value="medium">O'rta</option>
+          <option value="hard">Qiyin</option>
+        </select>
+        <button id="collect">Avto-to'plash (hozir)</button>
+      </div>
+      <div class="row sm">
+        <label><input type="checkbox" id="autoTimer" /> O'z-o'zidan soatiga 1 marta to'plasın</label>
+        <button id="export">Savollarni eksport (.json)</button>
+        <button id="clear">Barchasini tozalash</button>
+      </div>
+    </section>
+
+    <section class="stats card">
+      <div>Jami: <span id="count">0</span></div>
+      <div>Ko'rinayotgan: <span id="visible">0</span></div>
+      <div>So'nggi yangilash: <span id="lastSync">-</span></div>
+    </section>
+
+    <section class="list" id="list"></section>
+  </main>
+
+  <footer>
+    <small>© 2025 zpiimasavollar • Frontend statik versiya. Server cron uchun README ni ko'ring.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
